@@ -1,0 +1,13 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+    "./renderer/**/*.{js,ts,jsx,tsx}",
+    "./renderer/index.html",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
